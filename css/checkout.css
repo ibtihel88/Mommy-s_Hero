@@ -1,0 +1,130 @@
+/*---------------------------General------------------------------------*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  margin: 15px 0;
+  font-family: "Nunito", sans-serif;
+  font-size: 17px;
+  padding: 8px;
+}
+
+h3 {
+  margin-bottom: 10px;
+}
+
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+  
+  .col-1 {
+    flex: 75%;
+  }
+
+  .col-2 {
+    flex: 50%;
+  }
+
+  .col-3 {
+    flex: 25%;
+  }
+  
+  .col-3,
+  .col-2,
+  .col-1 {
+    padding: 0 20px;
+    margin-top: 5px;
+  }
+  
+  .container {
+    background-color: white;
+    padding: 15px 20px 15px 20px;
+    border: 1px solid #b79f93;
+    border-radius: 5px;
+  }
+  
+  input[type=text] , input[type=email]{
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 12px;
+    border: 1px solid #618293;
+    border-radius: 3px;
+  }
+
+  input[type=radio] {
+    height: 18px;
+    width: 18px;
+    appearance: none;
+    border: 1px solid #618293;
+    border-radius: 50%;
+    position: relative;
+  }
+
+  input[type=radio]:checked {
+    background-color: #ffffff;
+  }
+
+  input[type="radio"]:checked::before {
+    content:"";
+    display: block;
+    width: 9px;
+    height: 9px;
+    background-color: #618293;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+  
+  label {
+    margin-bottom: 10px;
+    display: inline-block;
+  }
+  
+  img {
+    margin: 0 0 20px 0;
+  }
+  
+  .btn {
+    background-color: #618293;
+    color: white;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    width: 100%;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 17px;
+  }
+  
+  .btn:hover {
+    background-color: #618293b4;
+  }
+
+  table {
+    border-collapse: collapse;
+  }
+  
+  #order-summary a , td{ 
+    padding-right: 30px;
+    text-decoration: none;
+    color: #618293 ; 
+  }
+  
+  
+  @media (max-width: 800px) {
+    .row {
+      flex-direction: column;
+    }
+    .col-3 {
+      margin-bottom: 20px;
+    }
+  }

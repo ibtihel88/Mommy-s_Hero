@@ -1,0 +1,139 @@
+/*---------------------------General------------------------------------*/
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    font-family: "Nunito", sans-serif;
+}
+
+.wrapper {
+    width: 1100px;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+/*-----------------------------Haeder-----------------------------*/
+header {
+    height: 150px;
+}
+
+header img {
+    float: left;
+    margin-top: 9px;
+    width: 320px;
+    height: 140px;
+}
+
+header nav {
+    float: right;
+    margin-top: 60px;
+}
+
+ul {
+    list-style: none;
+}
+
+header nav ul li a {
+    font-weight: bold;
+    margin-right: 40px; 
+    font-size: 18px;
+    color: #b79f93;
+}
+
+header nav ul li {
+    display: inline-block;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/*----------------Section-------------------*/
+section {
+    height: 500px;
+}
+
+
+h1{
+    margin: 40px 0;
+    text-align: center;
+    font-size: 90px;
+    font-style: italic;
+    color: #618293;
+}
+
+section a{
+    text-align: center;
+    padding: 20px;
+    color: #b79f93;
+    border-radius: 5px;
+    margin-left: 50%;
+    margin-bottom: 20px;
+    
+}
+
+
+
+
+/*----------------Footer-------------------*/
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    background-color: #b2c3ca;
+}
+
+footer .wrapper {
+    display: flex;
+    width: 100%;
+    max-width: 1200px;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap; 
+    gap: 20px; 
+}
+
+footer .col {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+footer img {
+    height: 250px;
+    width: 170px;
+}
+
+
+.follow {
+    margin-top: 10px;
+}
+
+
+footer i {
+    margin-top: 15px;
+    margin-right: 15px;
+    color: #464749;
+}
+
+footer i:hover {
+    color: #8f5c4f;
+}
+
+.col p {
+    margin-top: 8px;
+}
+
+.col a {
+    color: black;
+    margin-top: 8px;
+}
+
+.col a:hover {
+    color: #8f5c4f;
+}

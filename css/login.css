@@ -1,0 +1,99 @@
+/*---------------------------General------------------------------------*/
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    font-family: "Nunito", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+/*------------------------------------------------------------------------------------------------------*/ 
+ .message{
+    position: fixed;
+    top:0;
+    margin:0 auto;
+    width: 100%;
+    background-color: #d6c7c1;
+    padding:15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+ }
+ 
+ .message span{
+    font-size: 20px;
+    color: white;
+ }
+ 
+ .message i{
+    cursor: pointer;
+    color:#618293;
+    font-size: 30px;
+ }  
+/*------------------------------------------------------------------------------------------------------*/
+.form-container{
+    width: 500px;
+    border:3px solid #618293;
+    border-radius: 20px;
+ }
+ 
+ .form-container form{
+    padding:20px;
+    text-align: center;
+ }
+ 
+ .form-container form h3{
+    font-size: 33px;
+ }
+ 
+ .form-container form .box{
+    width: 100%;
+    height: 50px;
+    margin:15px 0;
+ }
+
+
+ .form-container form input{
+    width: 100%;
+    height: 100%;
+    font-size: 16px;
+    border: 1px solid #618293;
+    border-radius: 20px;
+    text-align: center;
+    background-color: white;
+ }
+
+ .form-container .btn{
+    width: 50%;
+    height: 45px;
+    margin:10px 0 0 0;
+    background-color: white;
+    cursor: pointer;
+    font-size: 18px;
+ }
+
+ .form-container .btn:hover{
+    color: white;
+    background-color: #618293;
+    border: none;
+ }
+ 
+ .form-container form p{
+    margin-top: 17px;
+    font-size: 17px;
+ }
+ 
+ .form-container form p a{
+    color:#b79f93;
+    text-decoration: none;
+    font-weight: bold;
+ }
+ 
+ .form-container form p a:hover{
+    text-decoration: underline;
+ }
